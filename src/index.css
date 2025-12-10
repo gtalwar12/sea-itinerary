@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Custom theme for muted aesthetic */
+@theme {
+  /* Muted color palette - stone/linen tones */
+  --color-linen-50: #faf9f7;
+  --color-linen-100: #f5f3f0;
+  --color-linen-200: #e8e4de;
+  --color-linen-300: #d6d0c7;
+  --color-linen-400: #b8b0a3;
+  --color-linen-500: #9a9080;
+  --color-linen-600: #7d7467;
+  --color-linen-700: #665e53;
+  --color-linen-800: #554f46;
+  --color-linen-900: #48433c;
+  --color-linen-950: #272521;
+
+  /* Quiet slate for text */
+  --color-quiet-50: #f8fafc;
+  --color-quiet-100: #f1f5f9;
+  --color-quiet-200: #e2e8f0;
+  --color-quiet-300: #cbd5e1;
+  --color-quiet-400: #94a3b8;
+  --color-quiet-500: #64748b;
+  --color-quiet-600: #475569;
+  --color-quiet-700: #334155;
+  --color-quiet-800: #1e293b;
+  --color-quiet-900: #0f172a;
+
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Georgia', 'Cambria', 'Times New Roman', serif;
+}
+
+/* Base styles */
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-linen-50 text-quiet-700 min-h-screen;
+  margin: 0;
+  padding: 0;
+}
+
+/* Soft link styles */
+a {
+  @apply text-quiet-600 no-underline transition-colors duration-200;
+}
+
+a:hover {
+  @apply text-quiet-800;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-linen-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-linen-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-linen-400;
+}
